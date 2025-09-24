@@ -7,3 +7,4 @@ app.use(cors());
 app.use(express.json());
 
 export default app;
+console.log('test')

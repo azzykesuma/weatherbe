@@ -8,8 +8,8 @@ if (!process.env.REDIS_HOST || !process.env.REDIS_PORT) {
 }
 
 const redis = new Redis({
-  host: "localhost",
-  port: parseInt(PORTS.REDIS || "6379"),
+  host: PORTS.SERVER,
+  port: parseInt(process.env.REDIS_PORT),
 });
 
 export default redis;

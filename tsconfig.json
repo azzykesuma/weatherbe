@@ -1,19 +1,22 @@
 {
-    "extends": "@tsconfig/node22/tsconfig.json",
-    "compilerOptions": {
-      "outDir": "./dist",
-      "rootDir": "./src",
-      "forceConsistentCasingInFileNames": true,
-      "experimentalDecorators": true,
-      "baseUrl": ".",
-      "paths": {
-        "@/*": ["src/*"],
-        "@errors/*": ["src/errors/*"]
-      }
+  "extends": "@tsconfig/node22/tsconfig.json",
+  "compilerOptions": {
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "forceConsistentCasingInFileNames": true,
+    "experimentalDecorators": true,
+    "baseUrl": "./src",
+    "paths": {
+      "@/*": ["./*"],   
+      "@errors/*": ["./errors/*"]
     },
-    "include": ["src/**/*"],
-    "exclude": ["node_modules", "dist"],
-    "ts-node": {
-      "files": true
-    }
+    "moduleResolution": "node16",  // Changed from "bundler"
+    "allowImportingTsExtensions": false,
+    "noEmit": false
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"],
+  "tsx": {
+    "files": true
   }
+}
